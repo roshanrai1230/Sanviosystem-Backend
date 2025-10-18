@@ -14,7 +14,7 @@ router.post('/', async (req, res) => {
     const { name, description, price, offer, rating, category, images } = req.body;
 
     // Validation
-    if (!name || !price || !category || !images || images.length === 0) {
+    if (!name || !category || !images || images.length === 0) {
       return res.status(400).json({ error: "Missing required fields or images" });
     }
 
